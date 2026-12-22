@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "timeout_seconds": 120,
+ "steps": [
+  {
+   "action": "wait",
+   "frames": 30
+  },
+  {
+   "action": "screenshot",
+   "file": "01-now.png"
+  },
+  {
+   "action": "drag",
+   "x1": 420,
+   "y1": 250,
+   "x2": 60,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "02-hours.png"
+  },
+  {
+   "action": "drag",
+   "x1": 420,
+   "y1": 250,
+   "x2": 60,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "03-days.png"
+  },
+  {
+   "action": "drag",
+   "x1": 60,
+   "y1": 250,
+   "x2": 420,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "drag",
+   "x1": 60,
+   "y1": 250,
+   "x2": 420,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "04-back-to-now.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 190,
+   "callbacks": [
+    "refresh"
+   ]
+  },
+  {
+   "action": "wait",
+   "frames": 10
+  },
+  {
+   "action": "screenshot",
+   "file": "05-updating.png"
+  },
+  {
+   "action": "wait",
+   "frames": 150
+  },
+  {
+   "action": "screenshot",
+   "file": "06-updated.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 92,
+   "callbacks": [
+    "open_city"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "city_view",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "expect_visible",
+   "name": "main_view",
+   "visible": false
+  },
+  {
+   "action": "screenshot",
+   "file": "07-city-auto.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 307,
+   "callbacks": [
+    "city_stop",
+    "city_step"
+   ]
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 307,
+   "callbacks": [
+    "city_stop",
+    "city_step"
+   ]
+  },
+  {
+   "action": "wait",
+   "frames": 5
+  },
+  {
+   "action": "screenshot",
+   "file": "08-city-listed.png"
+  },
+  {
+   "action": "expect_visible",
+   "name": "city_detail_box",
+   "visible": true
+  },
+  {
+   "action": "tap",
+   "x": 290,
+   "y": 400,
+   "callbacks": [
+    "city_ok"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "main_view",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "wait",
+   "frames": 10
+  },
+  {
+   "action": "screenshot",
+   "file": "09-city-chosen.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 92,
+   "callbacks": [
+    "open_city"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "city_view",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 145,
+   "callbacks": [
+    "city_stop",
+    "city_step"
+   ]
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 145,
+   "callbacks": [
+    "city_stop",
+    "city_step"
+   ]
+  },
+  {
+   "action": "wait",
+   "frames": 5
+  },
+  {
+   "action": "expect_visible",
+   "name": "city_detail_auto_box",
+   "visible": true
+  },
+  {
+   "action": "tap",
+   "x": 190,
+   "y": 400,
+   "callbacks": [
+    "city_cancel"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "main_view",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "drag",
+   "x1": 240,
+   "y1": 476,
+   "x2": 240,
+   "y2": 60
+  },
+  {
+   "action": "wait",
+   "frames": 60
+  },
+  {
+   "action": "expect_visible",
+   "name": "units_off",
+   "visible": true
+  },
+  {
+   "action": "screenshot",
+   "file": "10-settings.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 150,
+   "callbacks": [
+    "units_toggle"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "units_on",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 400,
+   "callbacks": []
+  },
+  {
+   "action": "wait",
+   "frames": 60
+  },
+  {
+   "action": "screenshot",
+   "file": "11-now-fahrenheit.png"
+  },
+  {
+   "action": "drag",
+   "x1": 420,
+   "y1": 250,
+   "x2": 60,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "12-hours-fahrenheit.png"
+  }
+ ]
+}
