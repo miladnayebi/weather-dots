@@ -32,6 +32,19 @@ design), [`icons.png`](docs/design/icons.png); simulator captures:
 [`sim-flow.png`](docs/design/sim-flow.png).
 Device screenshots: [`docs/design/device/`](docs/design/device/).
 
+**Platform:** an app for **ESP-Mosaico**, a round-screen device built on Espressif's
+**ESP32-S31** chip. It uses the device's Wi-Fi for the forecast.
+
+**Build:** this project builds only inside the
+[ESP-Mosaico Vibe workspace](https://github.com/esp-mosaico/esp-mosaico-vibe).
+Clone it into the workspace's `projects/` folder as `weather_dots`:
+
+```sh
+git clone https://github.com/miladnayebi/weather-dots.git projects/weather_dots
+```
+
+The commands below then run from the workspace root.
+
 Created with `python mosaico.py project init` from the Hello World template.
 The same GSP scene and portable C UI run on PC and ESP-Mosaico.
 
