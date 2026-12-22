@@ -1,0 +1,32 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Weather Dots",
+    "content_type": "software",
+    "category_id": 30,
+    "tags": ["weather", "forecast", "rain", "temperature", "wifi"]
+  },
+  "firmware": "build/weather_dots-system-update.irisfw",
+  "website": {
+    "readme": "release/website/readme.md",
+    "changelog": "release/website/changelog.md",
+    "covers": ["release/website/cover.png"]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "zh-CN": {
+        "name": "点阵天气",
+        "description": "当前天气、未来 12 小时气温和降雨，以及 4 天预报。环形点阵显示接下来 12 小时何时下雨。自动定位或从 143 个城市中选择。需在 Vibe Mode 中设置 Wi-Fi。",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      },
+      "en": {
+        "name": "Weather Dots",
+        "description": "Weather now, the next 12 hours and 4 days ahead. A ring of dots shows when rain is likely. Finds your city or pick one of 143. Needs Wi-Fi set up in Vibe Mode.",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      }
+    }
+  }
+}

@@ -48,3 +48,6 @@ __pycache__/
 Thumbs.db
 
 # Keep sdkconfig*.defaults, idf_component.yml and source assets versioned.
+
+# Ideas release ZIP (rebuilt by mosaico.py project package)
+dist/
